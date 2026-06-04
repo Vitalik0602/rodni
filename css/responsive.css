@@ -1,0 +1,409 @@
+/* ==========================================
+   responsive.css
+========================================== */
+
+/* =========================
+   1200px
+========================= */
+
+@media (max-width:1200px){
+
+    .container{
+        max-width:1000px;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+}
+
+/* =========================
+   768px — мобильное меню
+========================= */
+
+@media(max-width:768px){
+
+    /* --- Горизонтальный скролл --- */
+    html, body{
+        overflow-x:hidden;
+        width:100%;
+    }
+
+    .container{
+        width:100%;
+        overflow:hidden;
+    }
+
+    /* --- Хедер --- */
+    .header-container{
+        display:flex;
+        flex-direction:row;
+        justify-content:space-between;
+        align-items:center;
+        min-height:70px;
+        gap:0;
+    }
+
+    /* Кнопка "Записаться" скрыта на мобиле */
+    .desktop-btn{
+        display:none !important;
+    }
+
+    /* Бургер виден */
+    .burger{
+        display:flex;
+        flex-shrink:0;
+    }
+
+    .logo img{
+        height:50px;
+        width:auto;
+    }
+
+    /* --- Мобильное меню --- */
+    .nav{
+        position:fixed;
+        top:70px;
+        left:-100%;
+        width:100%;
+        height:calc(100vh - 70px);
+        background:#fff;
+        flex-direction:column;
+        justify-content:flex-start;
+        align-items:center;
+        padding-top:50px;
+        gap:25px;
+        transition:.35s cubic-bezier(.4,0,.2,1);
+        box-shadow:0 20px 50px rgba(0,0,0,.08);
+        z-index:1100;
+    }
+
+    .nav.active{
+        left:0;
+    }
+
+    .nav a{
+        font-size:18px;
+        font-weight:700;
+        padding:10px 0;
+    }
+
+    /* Кнопка в меню */
+    .nav::after{
+        content:'Записаться';
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+        margin-top:10px;
+        padding:14px 32px;
+        background:var(--primary);
+        color:#fff;
+        font-weight:700;
+        font-size:16px;
+        border-radius:50px;
+        font-family:inherit;
+        cursor:pointer;
+    }
+
+    /* --- Hero --- */
+    .hero{
+        padding-top:70px;
+        padding-bottom:70px;
+    }
+
+    .hero-container{
+        grid-template-columns:1fr;
+        text-align:center;
+        gap:40px;
+    }
+
+    .hero h1{
+        font-size:38px;
+        line-height:1.2;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .hero-buttons .btn{
+        width:100%;
+        max-width:320px;
+    }
+
+    .hero-image{
+        max-width:480px;
+        margin:auto;
+    }
+
+    /* --- Сетки --- */
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .directions-grid{
+        grid-template-columns:1fr;
+    }
+
+    .advantages-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .helper-grid{
+        grid-template-columns:1fr;
+    }
+
+    .gallery-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .reviews-grid{
+        grid-template-columns:1fr;
+    }
+
+    .contacts-grid{
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .footer img{
+        margin:auto;
+    }
+
+    /* --- Прочее --- */
+    .section-header h2{
+        font-size:32px;
+    }
+
+    .direction-card{
+        padding:35px;
+    }
+
+    .direction-card h3{
+        font-size:24px;
+    }
+
+    .advantage-card{
+        padding:20px;
+        font-size:14px;
+    }
+
+    .diagnostic-box{
+        padding:50px 25px;
+    }
+
+    .diagnostic-box h2{
+        font-size:30px;
+    }
+
+    .helper-card{
+        font-size:20px;
+    }
+
+    .gallery-grid img{
+        height:200px;
+    }
+
+    .form-wrapper{
+        padding:35px 20px;
+    }
+
+    .social-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+/* =========================
+   576px
+========================= */
+
+@media (max-width:576px){
+
+    section{
+        padding:60px 0;
+    }
+
+    .container{
+        padding:0 16px;
+    }
+
+    .hero h1{
+        font-size:30px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    .hero-badge{
+        font-size:12px;
+    }
+
+    .section-header{
+        margin-bottom:35px;
+    }
+
+    .section-header h2{
+        font-size:26px;
+    }
+
+    .section-header p{
+        font-size:14px;
+    }
+
+    .advantages-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gallery-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gallery-grid img{
+        height:180px;
+    }
+
+    .review-card{
+        padding:25px;
+    }
+
+    .form-wrapper{
+        border-radius:20px;
+    }
+
+    .checkbox{
+        align-items:flex-start;
+    }
+
+    .direction-card{
+        padding:28px;
+    }
+
+    .helper-card{
+        padding:25px;
+        font-size:18px;
+    }
+
+    .contacts-grid div{
+        padding:25px;
+    }
+
+    .diagnostic-box{
+        padding:40px 20px;
+    }
+
+}
+
+/* =========================
+   420px
+========================= */
+
+@media (max-width:420px){
+
+    .hero h1{
+        font-size:26px;
+    }
+
+    .hero-image{
+        max-width:100%;
+    }
+
+    .advantages-grid{
+        grid-template-columns:1fr;
+    }
+
+    .gallery-grid{
+        grid-template-columns:1fr;
+    }
+
+    .gallery-grid img{
+        height:240px;
+    }
+
+    .section-header h2{
+        font-size:24px;
+    }
+
+    .direction-icon{
+        font-size:48px;
+    }
+
+    .diagnostic-box h2{
+        font-size:24px;
+    }
+
+    .btn{
+        padding:14px 20px;
+        font-size:14px;
+    }
+
+    .back-to-top,
+    .whatsapp-btn{
+        right:16px;
+    }
+
+    .back-to-top{
+        bottom:20px;
+    }
+
+    .whatsapp-btn{
+        bottom:80px;
+    }
+
+}
+
+/* ==========================================
+   TOUCH DEVICES
+========================================== */
+
+@media (hover:none){
+
+    .btn:hover,
+    .direction-card:hover,
+    .gallery-grid img:hover,
+    .document-card:hover,
+    .specialist-card:hover{
+        transform:none;
+        box-shadow:var(--shadow);
+    }
+
+}
+
+/* ==========================================
+   LARGE SCREENS
+========================================== */
+
+@media (min-width:1600px){
+
+    .container{
+        max-width:1400px;
+    }
+
+    .hero h1{
+        font-size:72px;
+    }
+
+    .section-header h2{
+        font-size:52px;
+    }
+
+}
+
+/* ==========================================
+   MOBILE MENU HELPER
+========================================== */
+
+.mobile-menu-btn{
+    display:none;
+}
